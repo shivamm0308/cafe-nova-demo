@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Nova | Fresh Coffee, Good Food & Great Moments</title>
+  <meta name="description" content="Discover Café Nova — fresh coffee, delicious food and a warm atmosphere in the heart of Lucknow." />
+  <meta name="theme-color" content="#171512" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Café Nova | Fresh Coffee, Good Food & Great Moments" />
+  <meta property="og:description" content="Fresh coffee, good food, great moments. Visit Café Nova in Hazratganj, Lucknow." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80" />
+
+  <!-- Favicon (inline SVG coffee cup, no external file needed) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238B5E3C'/%3E%3Cpath d='M16 26h28v14a10 10 0 0 1-10 10H26a10 10 0 0 1-10-10V26z' fill='%23F8F5F0'/%3E%3Cpath d='M44 28h4a6 6 0 0 1 0 12h-4' fill='none' stroke='%23F8F5F0' stroke-width='3'/%3E%3Cpath d='M22 22c0-3 3-3 3-6M30 22c0-3 3-3 3-6M38 22c0-3 3-3 3-6' fill='none' stroke='%23D9B99B' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Playfair Display (headings) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome icons via CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#home" class="navbar__logo">
+        <i class="fa-solid fa-mug-saucer" aria-hidden="true"></i>
+        <span>Café <em>Nova</em></span>
+      </a>
+
+      <nav class="navbar__nav" aria-label="Primary">
+        <ul class="navbar__links">
+          <li><a href="#home" class="nav-link" data-nav>Home</a></li>
+          <li><a href="#about" class="nav-link" data-nav>About</a></li>
+          <li><a href="#menu" class="nav-link" data-nav>Menu</a></li>
+          <li><a href="#gallery" class="nav-link" data-nav>Gallery</a></li>
+          <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="#menu" class="btn btn--primary btn--sm">Order Now</a>
+        <button class="navbar__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile nav panel -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <ul class="mobile-nav__links">
+      <li><a href="#home" class="mobile-nav-link" data-nav>Home</a></li>
+      <li><a href="#about" class="mobile-nav-link" data-nav>About</a></li>
+      <li><a href="#menu" class="mobile-nav-link" data-nav>Menu</a></li>
+      <li><a href="#gallery" class="mobile-nav-link" data-nav>Gallery</a></li>
+      <li><a href="#contact" class="mobile-nav-link" data-nav>Contact</a></li>
+    </ul>
+    <a href="#menu" class="btn btn--primary mobile-nav-link" data-nav>Order Now</a>
+  </div>
+  <div class="mobile-nav__backdrop" id="mobileNavBackdrop"></div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__media">
+        <img
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1800&q=80"
+          alt="Freshly poured cappuccino with latte art at Café Nova"
+          class="hero__img"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="eyebrow reveal">Café Nova · Hazratganj, Lucknow</p>
+        <h1 class="hero__headline reveal">
+          Fresh Coffee.<br />
+          Good Food.<br />
+          <span class="hero__headline-accent">Great Moments.</span>
+        </h1>
+        <p class="hero__subtext reveal">Crafted with passion, served with warmth.</p>
+        <div class="hero__actions reveal">
+          <a href="#menu" class="btn btn--primary btn--lg" data-nav>View Menu</a>
+          <a href="#contact" class="btn btn--outline-light btn--lg" data-nav>Visit Us</a>
+        </div>
+      </div>
+
+      <a href="#stats" class="hero__scroll-cue" aria-label="Scroll to explore" data-nav>
+        <span class="hero__scroll-cue-line"></span>
+        <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" id="stats" aria-label="Café Nova at a glance">
+      <div class="container stats__grid">
+        <div class="stat-card reveal">
+          <span class="stat-card__value">4.8<i class="fa-solid fa-star" aria-hidden="true"></i></span>
+          <span class="stat-card__label">Customer Rating</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-card__value">500+</span>
+          <span class="stat-card__label">Happy Customers</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-card__value">20+</span>
+          <span class="stat-card__label">Menu Items</span>
+        </div>
+        <div class="stat-card reveal">
+          <span class="stat-card__value stat-card__value--sm">8 AM–10 PM</span>
+          <span class="stat-card__label">Open Daily</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TODAY'S SPECIALS ============ -->
+    <section class="specials" id="specials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Today's Specials</p>
+          <h2>A few favorites from our kitchen</h2>
+          <svg class="section-heading__accent" viewBox="0 0 120 16" aria-hidden="true">
+            <path d="M2 12c14-14 24 4 38-4s24 4 38-4 24 4 40-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="specials__grid">
+          <article class="special-card reveal">
+            <div class="special-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="Cappuccino with latte art in a white cup" />
+              <span class="badge">Chef's Pick</span>
+            </div>
+            <div class="special-card__body">
+              <span class="special-card__category">Coffee</span>
+              <h3>Cappuccino</h3>
+              <p>Double espresso, steamed milk and a velvety layer of microfoam.</p>
+              <div class="special-card__footer">
+                <span class="price">₹149</span>
+                <button class="btn btn--sm btn--primary order-btn" data-item="Cappuccino" data-price="₹149">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="special-card reveal">
+            <div class="special-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80" alt="Café Burger with fries" />
+              <span class="badge">Best Seller</span>
+            </div>
+            <div class="special-card__body">
+              <span class="special-card__category">Food</span>
+              <h3>Café Burger</h3>
+              <p>Grilled patty, melted cheese and house sauce in a toasted bun.</p>
+              <div class="special-card__footer">
+                <span class="price">₹199</span>
+                <button class="btn btn--sm btn--primary order-btn" data-item="Café Burger" data-price="₹199">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="special-card reveal">
+            <div class="special-card__media">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80" alt="Slice of rich chocolate cake" />
+              <span class="badge">Sweet Tooth</span>
+            </div>
+            <div class="special-card__body">
+              <span class="special-card__category">Desserts</span>
+              <h3>Chocolate Cake</h3>
+              <p>Layered dark chocolate sponge with a silky ganache finish.</p>
+              <div class="special-card__footer">
+                <span class="price">₹129</span>
+                <button class="btn btn--sm btn--primary order-btn" data-item="Chocolate Cake" data-price="₹129">Order</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1442550528053-c431ecb55509?auto=format&fit=crop&w=900&q=80" alt="Cozy corner seating inside Café Nova" />
+          <div class="about__media-frame" aria-hidden="true"></div>
+        </div>
+        <div class="about__content reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2>More Than Just Coffee</h2>
+          <p>At Café Nova, we believe great coffee brings people together. From freshly brewed coffee to delicious bites, every item is prepared with care and served with warmth.</p>
+          <ul class="about__points">
+            <li><i class="fa-solid fa-seedling" aria-hidden="true"></i> Locally sourced, freshly roasted beans</li>
+            <li><i class="fa-solid fa-heart" aria-hidden="true"></i> Recipes made with genuine care</li>
+            <li><i class="fa-solid fa-people-roof" aria-hidden="true"></i> A warm space to slow down and connect</li>
+          </ul>
+          <a href="#gallery" class="btn btn--outline" data-nav>Our Story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <p class="eyebrow">Our Menu</p>
+          <h2>Everything We Serve</h2>
+          <svg class="section-heading__accent" viewBox="0 0 120 16" aria-hidden="true">
+            <path d="M2 12c14-14 24 4 38-4s24 4 38-4 24 4 40-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+          <p class="section-heading__sub">Handpicked coffee, food, desserts and drinks — freshly made every day.</p>
+        </div>
+
+        <div class="menu__filters" role="tablist" aria-label="Filter menu by category" id="menuFilters">
+          <button class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="coffee">Coffee</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="food">Food</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="desserts">Desserts</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="drinks">Drinks</button>
+        </div>
+
+        <!-- Menu cards are rendered here dynamically from js/script.js (menuData array) -->
+        <div class="menu__grid" id="menuGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>Inside Café Nova</h2>
+          <svg class="section-heading__accent" viewBox="0 0 120 16" aria-hidden="true">
+            <path d="M2 12c14-14 24 4 38-4s24 4 38-4 24 4 40-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="gallery__grid" id="galleryGrid">
+          <button class="gallery-item reveal" data-index="0" aria-label="Open image: Coffee beans, enlarge">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80" alt="Freshly roasted coffee beans" />
+          </button>
+          <button class="gallery-item reveal" data-index="1" aria-label="Open image: Barista pouring latte art, enlarge">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=800&q=80" alt="Barista pouring latte art" />
+          </button>
+          <button class="gallery-item reveal" data-index="2" aria-label="Open image: Café interior seating, enlarge">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Warm interior seating area at Café Nova" />
+          </button>
+          <button class="gallery-item reveal" data-index="3" aria-label="Open image: Pastry display, enlarge">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?auto=format&fit=crop&w=800&q=80" alt="Display case with fresh pastries and desserts" />
+          </button>
+          <button class="gallery-item reveal" data-index="4" aria-label="Open image: Latte art close-up, enlarge">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=800&q=80" alt="Close-up of heart shaped latte art" />
+          </button>
+          <button class="gallery-item reveal" data-index="5" aria-label="Open image: Outdoor seating ambience, enlarge">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=800&q=80" alt="Outdoor café seating and ambience" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+      <button class="lightbox__close" id="lightboxClose" aria-label="Close image viewer"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+      <figure class="lightbox__figure">
+        <img id="lightboxImg" src="" alt="" />
+        <figcaption id="lightboxCaption"></figcaption>
+      </figure>
+      <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+    </div>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>What Our Guests Say</h2>
+          <svg class="section-heading__accent" viewBox="0 0 120 16" aria-hidden="true">
+            <path d="M2 12c14-14 24 4 38-4s24 4 38-4 24 4 40-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+          <p class="section-heading__sub">Sample reviews shared for demonstration purposes.</p>
+        </div>
+
+        <div class="testimonials__grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p>"Amazing coffee and beautiful atmosphere."</p>
+            <footer>— Rahul</footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p>"Perfect place to relax and spend time with friends."</p>
+            <footer>— Ananya</footer>
+          </blockquote>
+          <blockquote class="testimonial-card reveal">
+            <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p>"Loved the food, service and ambience."</p>
+            <footer>— Arjun</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION + CONTACT ============ -->
+    <section class="location" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Find Us</p>
+          <h2>Find Us</h2>
+          <svg class="section-heading__accent" viewBox="0 0 120 16" aria-hidden="true">
+            <path d="M2 12c14-14 24 4 38-4s24 4 38-4 24 4 40-4" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <div class="location__grid">
+          <div class="location__info reveal">
+            <ul class="location__list">
+              <li>
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <div>
+                  <span class="location__label">Address</span>
+                  <span>123 Hazratganj, Lucknow, Uttar Pradesh</span>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                <div>
+                  <span class="location__label">Phone</span>
+                  <a href="tel:+919876543210">+91 98765 43210</a>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                <div>
+                  <span class="location__label">Email</span>
+                  <a href="mailto:hello@cafenova.demo">hello@cafenova.demo</a>
+                </div>
+              </li>
+              <li>
+                <i class="fa-solid fa-clock" aria-hidden="true"></i>
+                <div>
+                  <span class="location__label">Opening Hours</span>
+                  <span>Monday – Sunday, 8:00 AM – 10:00 PM</span>
+                </div>
+              </li>
+            </ul>
+
+            <a class="btn btn--primary" id="directionsBtn" href="https://www.google.com/maps/search/?api=1&query=123+Hazratganj+Lucknow+Uttar+Pradesh" target="_blank" rel="noopener noreferrer">
+              Get Directions <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <h3>Send us a message</h3>
+              <div class="form-row">
+                <label for="cf-name">Name</label>
+                <input type="text" id="cf-name" name="name" placeholder="Your name" autocomplete="name" required />
+                <span class="form-error" data-error-for="cf-name"></span>
+              </div>
+              <div class="form-row">
+                <label for="cf-email">Email</label>
+                <input type="email" id="cf-email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="form-error" data-error-for="cf-email"></span>
+              </div>
+              <div class="form-row">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" rows="4" placeholder="How can we help?" required></textarea>
+                <span class="form-error" data-error-for="cf-message"></span>
+              </div>
+              <button type="submit" class="btn btn--primary">Send Message</button>
+              <p class="form-success" id="formSuccess" role="status" hidden>Thanks! Your message has been noted — we'll get back to you shortly.</p>
+            </form>
+          </div>
+
+          <div class="location__map reveal">
+            <iframe
+              title="Café Nova location map"
+              src="https://www.google.com/maps?q=123+Hazratganj,+Lucknow,+Uttar+Pradesh&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="final-cta">
+      <div class="final-cta__media">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1800&q=80" alt="Warm coffee shop ambience" />
+        <div class="final-cta__overlay"></div>
+      </div>
+      <div class="container final-cta__content reveal">
+        <h2>Craving Something Delicious?</h2>
+        <p>Your perfect coffee break is waiting.</p>
+        <button class="btn btn--primary btn--lg whatsapp-btn" data-message="Hello Café Nova, I would like to know more about your menu.">
+          Order Now <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="navbar__logo footer__logo" data-nav>
+          <i class="fa-solid fa-mug-saucer" aria-hidden="true"></i>
+          <span>Café <em>Nova</em></span>
+        </a>
+        <p>Fresh coffee. Good food. Good vibes.</p>
+        <div class="footer__social">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Café Nova on Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Café Nova on Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home" data-nav>Home</a></li>
+          <li><a href="#about" data-nav>About</a></li>
+          <li><a href="#menu" data-nav>Menu</a></li>
+          <li><a href="#gallery" data-nav>Gallery</a></li>
+          <li><a href="#contact" data-nav>Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+919876543210">+91 98765 43210</a></li>
+          <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:hello@cafenova.demo">hello@cafenova.demo</a></li>
+          <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 123 Hazratganj, Lucknow, UP</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 Café Nova. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating action buttons -->
+  <a href="#" class="whatsapp-float whatsapp-btn" id="whatsappFloat" data-message="Hello Café Nova, I would like to know more about your menu." aria-label="Chat with Café Nova on WhatsApp" target="_blank" rel="noopener noreferrer">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+  </a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top" hidden>
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
